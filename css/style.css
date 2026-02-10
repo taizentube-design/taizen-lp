@@ -1648,3 +1648,29 @@ pre {white-space: pre-wrap;word-wrap: break-word;overflow-wrap: break-word;}
 	}/*追加指定ここまで*/
 
 
+/* ===== Legal pages (privacy/tokusho) ===== */
+.legal-page {
+  writing-mode: horizontal-tb;
+  letter-spacing: normal;
+  line-height: 1.9;
+  font-size: 15px;
+  color: #222;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  word-break: break-word;
+}
+.legal-page h1,.legal-page h2,.legal-page h3 { letter-spacing: normal; }
+.legal-page p { margin: 0 0 14px; }
+.legal-page ul,.legal-page ol { margin: 0 0 14px; padding-left: 1.2em; }
+.legal-page table { width: 100%; border-collapse: collapse; }
+.legal-page th,.legal-page td { padding: 12px 10px; vertical-align: top; }
+
+/* ===== Plan table alignment ===== */
+#plan .list { display:flex; flex-direction:column; }
+#plan .list p[style*="border-bottom"] { margin-bottom:10px !important; white-space:nowrap; }
+#plan .list ul { margin-bottom:18px !important; }
+#plan .list ul li { margin-bottom:6px; }
+#plan .list a { display:inline-flex; align-items:center; justify-content:center;
+  height:56px; padding:0 18px; white-space:nowrap; gap:8px; line-height:1; }
+#plan .list a .arrow { display:inline-block; }
