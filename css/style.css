@@ -1671,6 +1671,8 @@ pre {white-space: pre-wrap;word-wrap: break-word;overflow-wrap: break-word;}
 #plan .list p[style*="border-bottom"] { margin-bottom:10px !important; white-space:nowrap; }
 #plan .list ul { margin-bottom:18px !important; }
 #plan .list ul li { margin-bottom:6px; }
-#plan .list a { display:inline-flex; align-items:center; justify-content:center;
-  height:56px; padding:0 18px; white-space:nowrap; gap:8px; line-height:1; }
-#plan .list a .arrow { display:inline-block; }
+#plan .list .btn1 a {
+  display:inline-flex; align-items:center; justify-content:center;
+  height:56px; min-width:220px; padding:0 18px;
+  white-space:nowrap; gap:8px; line-height:1;
+}
